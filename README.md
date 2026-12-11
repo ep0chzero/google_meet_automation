@@ -26,7 +26,7 @@ This Python script uses Selenium to log into your Gmail account and then join a 
    ```
 4. Clone the repository:
    ```fish
-   git clone https://github.com/darkxdd/google_meet_automation.git
+   git clone https://github.com/ep0chzero/google_meet_automation.git
    ```
 5. Navigate to the project directory:
    ```fish
