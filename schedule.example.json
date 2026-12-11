@@ -1,0 +1,21 @@
+{
+  "timezone": "Asia/Kolkata",
+  "meetings": [
+    {
+      "title": "Morning Standup",
+      "url": "https://meet.google.com/abc-defg-hij",
+      "start": "10:00",
+      "duration": "30m",
+      "captions": true,
+      "transcript_path": "./transcripts/standup.md",
+      "min_participants": 2
+    },
+    {
+      "title": "Architecture Sync",
+      "url": "https://meet.google.com/klm-nopq-rst",
+      "start": "15:00",
+      "end": "16:00",
+      "captions": false
+    }
+  ]
+}
